@@ -1,0 +1,428 @@
+/* Base styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background: #f5f6fa;
+  font-family: 'Montserrat', Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main wrapper */
+.formulario-wrapper {
+  max-width: 1200px;
+  width: 95%;
+  margin: 2rem auto;
+  display: flex;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  min-height: 80vh;
+  overflow: hidden;
+}
+
+/* Image section */
+.formulario-img {
+  flex: 1;
+  max-width: 35%;
+  display: flex;
+  flex-direction: column;
+  background: #e9ecef;
+  border-right: 1px solid #e0e0e0;
+  padding: 2rem;
+}
+
+.institucional-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.logo-izquierda,
+.logo-derecha {
+  max-height: 80px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-javeriana, .logo-cuadrado {
+  max-width: 250px;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+.logo-horizontal {
+  display: none;
+}
+
+.titulo-secundario {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 1.5rem;
+}
+
+.institucional-foto {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+  margin-top: auto;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.formulario-img p {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #003366;
+  margin: 0.5rem 0 0 0;
+}
+
+/* Form section */
+.formulario-form {
+  flex: 2;
+  background: #f5f6fa;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.formulario-titulo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.formulario-titulo h2 {
+  color: #003366;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.formulario-titulo p {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #003366;
+}
+
+/* Form elements */
+.form-section {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #003366;
+  margin-bottom: 0.5rem;
+}
+
+.required-asterisk {
+  color: red;
+}
+
+.form-control, .form-select {
+  border-radius: 8px;
+  padding: 0.75rem;
+  border: 1px solid #ced4da;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #005596;
+  box-shadow: 0 0 0 0.2rem rgba(0,85,150,0.15);
+}
+
+.form-text {
+  color: #888;
+  font-size: 0.95em;
+  margin-top: 0.25rem;
+}
+
+/* Buttons */
+.btn-javeriana {
+  background: #005596;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 0.75rem 2rem;
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.btn-javeriana:hover {
+  background: #003366;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* Checkboxes and radio buttons */
+.check-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form-check {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.form-check-input {
+  width: 1.2em;
+  height: 1.2em;
+  margin-top: 0;
+  border: 2px solid #005596;
+}
+
+.form-check-label {
+  margin-left: 0.5rem;
+  color: #003366;
+}
+
+/* Error messages */
+.error-msg {
+  color: #d32f2f;
+  font-size: 0.95em;
+  margin-top: 0.25rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .formulario-wrapper {
+    width: 90%;
+    margin: 1rem auto;
+    flex-direction: column;
+  }
+
+  .formulario-img {
+    max-width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 1.5rem;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .institucional-header {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .logo-izquierda,
+  .logo-derecha {
+    max-height: 60px;
+    max-width: 45%;
+  }
+  
+  .logo-horizontal {
+    display: none;
+  }
+  
+  .institucional-foto {
+    display: block;
+    max-height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+  
+  .formulario-img p {
+    display: block;
+    margin-top: 1rem;
+  }
+  
+  .logo-cuadrado {
+    display: none;
+  }
+  
+  .titulo-secundario {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+    margin-top: 0.2rem;
+    width: 90%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .formulario-wrapper {
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+    min-height: 100vh;
+  }
+
+  .formulario-img {
+    max-width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 1.5rem;
+  }
+
+  .institucional-header {
+    margin-bottom: 1.5rem;
+    padding: 0 0.5rem;
+  }
+  
+  .logo-izquierda,
+  .logo-derecha {
+    max-height: 50px;
+    max-width: 42%;
+  }
+
+  .logo-javeriana {
+    max-width: 150px;
+  }
+
+  .titulo-principal {
+    font-size: 1.4rem;
+  }
+
+  .subtitulo-principal {
+    font-size: 1rem;
+  }
+
+  .titulo-secundario {
+    font-size: 1.1rem;
+  }
+
+  .institucional-foto {
+    max-height: 250px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .formulario-form {
+    padding: 1.5rem;
+  }
+
+  .formulario-titulo h2 {
+    font-size: 1.6rem;
+  }
+
+  .formulario-titulo p {
+    font-size: 1.1rem;
+  }
+
+  .form-section {
+    padding: 1.5rem;
+  }
+
+  .check-group {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .formulario-img {
+    padding: 1rem;
+  }
+
+  .institucional-header {
+    padding: 0 0.25rem;
+  }
+  
+  .logo-izquierda,
+  .logo-derecha {
+    max-height: 40px;
+    max-width: 40%;
+  }
+
+  .logo-javeriana {
+    max-width: 160px;
+  }
+
+  .titulo-principal {
+    font-size: 1.2rem;
+  }
+
+  .subtitulo-principal {
+    font-size: 0.9rem;
+  }
+
+  .titulo-secundario {
+    font-size: 1rem;
+  }
+
+  .formulario-form {
+    padding: 1rem;
+  }
+
+  .formulario-titulo h2 {
+    font-size: 1.4rem;
+  }
+
+  .formulario-titulo p {
+    font-size: 1rem;
+  }
+
+  .form-section {
+    padding: 1rem;
+  }
+
+  .form-control, .form-select {
+    padding: 0.5rem;
+  }
+
+  .btn-javeriana {
+    padding: 0.5rem 1rem;
+  }
+}
+
+/* Utility classes */
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-3 {
+  margin-bottom: 1rem;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.p{
+  background-color: #FFD700;
+  text-align: center;
+}
+
+/* Form validation styles */
+.was-validated .form-control:valid,
+.was-validated .form-select:valid {
+  border-color: #198754;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+}
+
+.was-validated .form-control:invalid,
+.was-validated .form-select:invalid {
+  border-color: #dc3545;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+}
