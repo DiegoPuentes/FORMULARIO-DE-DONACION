@@ -29,13 +29,13 @@ body {
 
 /* Image section */
 .formulario-img {
-  flex: 1;
-  max-width: 35%;
+  flex: 0 0 32%;
+  max-width: 32%;
   display: flex;
   flex-direction: column;
   background: #e9ecef;
   border-right: 1px solid #e0e0e0;
-  padding: 2rem;
+  padding: 1.5rem;
 }
 
 .institucional-header {
@@ -43,12 +43,12 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 0;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .logo-izquierda,
 .logo-derecha {
-  max-height: 80px;
+  max-height: 70px;
   width: auto;
   object-fit: contain;
 }
@@ -82,15 +82,24 @@ body {
 
 .formulario-img p {
   text-align: center;
-  font-size: 1.1rem;
+  font-size: 0.95rem;
   font-weight: 600;
   color: #003366;
-  margin: 0.5rem 0 0 0;
+  margin: 0.25rem 0;
+  line-height: 1.4;
+}
+
+.formulario-img p.p {
+  background-color: #FFD700;
+  padding: 0.5rem;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
 }
 
 /* Form section */
 .formulario-form {
-  flex: 2;
+  flex: 1;
   background: #f5f6fa;
   padding: 2rem;
   overflow-y: auto;
@@ -210,9 +219,8 @@ body {
   }
 
   .formulario-img {
+    flex: 0 0 auto;
     max-width: 100%;
-    height: auto;
-    min-height: auto;
     padding: 1.5rem;
     border-right: none;
     border-bottom: 1px solid #e0e0e0;
@@ -249,7 +257,8 @@ body {
   
   .formulario-img p {
     display: block;
-    margin-top: 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
   }
   
   .logo-cuadrado {
@@ -390,6 +399,10 @@ body {
   .btn-javeriana {
     padding: 0.5rem 1rem;
   }
+  
+  .formulario-img p {
+    font-size: 0.85rem;
+  }
 }
 
 /* Utility classes */
@@ -406,11 +419,6 @@ body {
 }
 
 .text-center {
-  text-align: center;
-}
-
-.p{
-  background-color: #FFD700;
   text-align: center;
 }
 
